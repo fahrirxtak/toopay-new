@@ -24,7 +24,6 @@ const LandingPage = () => {
       <Hero />
       <About />
       <Services />
-      <Pricing />
       <Work />
       <OurTeam />
       <Testimonials />

@@ -176,7 +176,6 @@ const Work = () => {
                   <h3 className="text-xl md:text-2xl font-semibold mb-1">
                     {project.title}
                   </h3>
-                  <p className="text-zinc-500 text-sm">{project.date}</p>
                 </div>
 
                 <div className="flex flex-wrap gap-2 mt-auto">
@@ -221,7 +220,10 @@ const Work = () => {
                   className="size-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out will-change-transform"
                 />
               </div>
-              <h4 data-mini-text className="font-semibold text-lg group-hover:text-blue-700 transition-colors">
+              <h4
+                data-mini-text
+                className="font-semibold text-lg group-hover:text-blue-700 transition-colors"
+              >
                 {t.work.miniTitle}
               </h4>
               <p data-mini-text className="text-zinc-500 text-sm">

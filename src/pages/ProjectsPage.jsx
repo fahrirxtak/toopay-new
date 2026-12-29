@@ -485,7 +485,6 @@ const ProjectsPage = () => {
                     <h3 className="text-xl font-semibold mb-1">
                       {project.title}
                     </h3>
-                    <p className="text-zinc-400 text-sm">{project.date}</p>
                   </div>
                   <div className="flex flex-wrap gap-2 justify-end">
                     {project.tags.map((tag, j) => (
